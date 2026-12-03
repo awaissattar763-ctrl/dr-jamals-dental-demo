@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Book an Appointment — Dr. Jamal's Dental Care, Karachi</title>
+<meta name="description" content="Concept demo: book a dentist at Dr. Jamal's Dental Care, Karachi — Saddar, Clifton, North Nazimabad and Gulistan-e-Johar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#0e7c6b; --teal-dark:#0a5c4f; --teal-light:#e6f4f1; --teal-mid:#cdeedd;
+  --navy:#10282e; --ink:#1d3338; --muted:#5b6f73; --line:#dfe9e7;
+  --bg:#f6faf9; --card:#ffffff; --gold:#c9a24b; --wa:#25d366; --wa-dark:#1da851;
+  --danger:#b3261e; --radius:16px;
+  --shadow:0 10px 30px rgba(16,40,46,.08);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;color:var(--navy);line-height:1.2}
+a{color:var(--teal);text-decoration:none}
+img{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.section-head{max-width:640px;margin:0 auto 36px;text-align:center}
+.section-head h2{font-size:clamp(26px,4vw,36px);margin-bottom:10px}
+.section-head p{color:var(--muted);font-size:16px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+
+/* concept demo bar */
+.demo-bar{background:#fff8e1;color:#7a5b00;font-size:13px;font-weight:600;text-align:center;padding:9px 16px;border-bottom:1px solid #f0dfa0}
+.demo-bar b{color:#5d4600}
+
+/* header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:11px;font-weight:800;color:var(--navy);font-size:18px;line-height:1.15}
+.logo small{display:block;font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.06em}
+.logo-mark{width:42px;height:42px;border-radius:12px;background:var(--teal);display:flex;align-items:center;justify-content:center;flex:none}
+.logo-mark svg{width:24px;height:24px}
+nav.main{margin-left:auto;display:flex;gap:26px;font-size:14.5px;font-weight:600}
+nav.main a{color:var(--ink)}
+nav.main a:hover{color:var(--teal)}
+.header-cta{display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:none;cursor:pointer;font-family:inherit;font-weight:700;font-size:15px;border-radius:999px;padding:12px 22px;transition:.15s}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-teal:hover{background:var(--teal-dark)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:var(--wa-dark)}
+.btn-ghost{background:#fff;color:var(--teal);border:1.5px solid var(--teal)}
+.btn-ghost:hover{background:var(--teal-light)}
+.btn-sm{padding:9px 16px;font-size:14px}
+.btn-block{width:100%}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+
+/* hero */
+.hero{background:linear-gradient(135deg,#0a5c4f 0%,#0e7c6b 55%,#149a7f 100%);color:#fff;padding:72px 0 84px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-140px;top:-140px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.07)}
+.hero::before{content:"";position:absolute;right:120px;bottom:-180px;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.05)}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{color:#fff;font-size:clamp(34px,5vw,54px);margin:14px 0 16px}
+.hero h1 em{color:#ffe9a8;font-style:normal}
+.hero p.lead{color:#d7efe9;font-size:18px;max-width:560px;margin-bottom:26px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero-cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.hero-cta .btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-note{margin-top:16px;font-size:13.5px;color:#bfe6dc}
+.hero-card{background:#fff;color:var(--ink);border-radius:20px;padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.25)}
+.hero-card h3{font-size:20px;margin-bottom:4px}
+.hero-card .sub{color:var(--muted);font-size:14px;margin-bottom:16px}
+.stat-row{display:flex;gap:10px;margin-top:18px}
+.stat{flex:1;background:var(--teal-light);border-radius:12px;padding:12px 10px;text-align:center}
+.stat b{display:block;font-size:19px;color:var(--navy)}
+.stat span{font-size:11.5px;color:var(--muted);font-weight:600}
+.stars{color:var(--gold);letter-spacing:2px;font-size:15px}
+.trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600;color:var(--ink)}
+.chip b{color:var(--teal)}
+
+/* booking widget */
+.booking{background:#fff;border-radius:24px;box-shadow:var(--shadow);margin-top:-48px;position:relative;z-index:5;padding:34px 34px 38px;border:1px solid var(--line)}
+.steps{display:flex;gap:0;margin-bottom:28px;overflow-x:auto}
+.step{flex:1;min-width:120px;text-align:center;position:relative;padding-top:30px;font-size:13px;font-weight:700;color:var(--muted)}
+.step::before{content:attr(data-n);position:absolute;top:0;left:50%;transform:translateX(-50%);width:26px;height:26px;border-radius:50%;background:#e3edeb;color:var(--muted);display:flex;align-items:center;justify-content:center;font-size:13px}
+.step::after{content:"";position:absolute;top:13px;left:calc(-50% + 16px);right:calc(50% + 16px);height:2px;background:#e3edeb}
+.step:first-child::after{display:none}
+.step.active{color:var(--teal)}
+.step.active::before{background:var(--teal);color:#fff}
+.step.done{color:var(--teal-dark)}
+.step.done::before{background:var(--teal-dark);color:#fff}
+.step.done::after{background:var(--teal)}
+.step h3{font-size:19px;margin-bottom:4px}
+.step-panel{display:none}
+.step-panel.show{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.panel-sub{color:var(--muted);font-size:14.5px;margin-bottom:20px}
+.opt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.opt{border:2px solid var(--line);border-radius:var(--radius);padding:18px;cursor:pointer;background:#fff;transition:.15s;text-align:left;font-family:inherit;width:100%}
+.opt:hover{border-color:var(--teal);box-shadow:var(--shadow)}
+.opt.sel{border-color:var(--teal);background:var(--teal-light);box-shadow:var(--shadow)}
+.opt h4{font-size:16.5px;color:var(--navy);margin-bottom:4px}
+.opt p{font-size:13.5px;color:var(--muted);line-height:1.5}
+.opt .tag{display:inline-block;font-size:11.5px;font-weight:700;color:var(--teal);background:#fff;border:1px solid var(--teal-mid);border-radius:999px;padding:3px 9px;margin-bottom:8px}
+.opt .meta{margin-top:10px;font-size:13px;font-weight:600;color:var(--ink)}
+.opt .meta span{color:var(--muted);font-weight:500}
+.svc-cat{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin:22px 0 10px}
+.svc-cat:first-child{margin-top:0}
+.date-strip{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px;margin-bottom:18px}
+.date-chip{flex:0 0 auto;border:2px solid var(--line);border-radius:14px;padding:10px 16px;text-align:center;cursor:pointer;background:#fff;font-family:inherit;min-width:86px}
+.date-chip:hover{border-color:var(--teal)}
+.date-chip.sel{border-color:var(--teal);background:var(--teal-light)}
+.date-chip .dow{display:block;font-size:11.5px;font-weight:700;text-transform:uppercase;color:var(--muted);letter-spacing:.06em}
+.date-chip .dnum{display:block;font-size:19px;font-weight:800;color:var(--navy);line-height:1.2}
+.date-chip .dmon{display:block;font-size:11.5px;color:var(--muted)}
+.date-chip.off{opacity:.45;cursor:not-allowed}
+.slot-grid{display:flex;flex-wrap:wrap;gap:10px}
+.slot{border:2px solid var(--line);border-radius:999px;padding:9px 18px;font-size:14.5px;font-weight:600;cursor:pointer;background:#fff;font-family:inherit}
+.slot:hover{border-color:var(--teal)}
+.slot.sel{border-color:var(--teal);background:var(--teal);color:#fff}
+.slot:disabled{opacity:.4;cursor:not-allowed;text-decoration:line-through}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:13.5px;font-weight:700;margin-bottom:6px;color:var(--navy)}
+.field input,.field textarea{width:100%;border:2px solid var(--line);border-radius:12px;padding:13px 15px;font-size:15.5px;font-family:inherit;color:var(--ink);background:#fff}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--teal)}
+.field .hint{font-size:12.5px;color:var(--muted);margin-top:5px}
+.field.err input{border-color:var(--danger)}
+.err-msg{color:var(--danger);font-size:13px;font-weight:600;margin-top:5px;display:none}
+.field.err .err-msg{display:block}
+.check-row{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;cursor:pointer}
+.check-row input{width:19px;height:19px;margin-top:2px;accent-color:var(--teal)}
+.nav-row{display:flex;justify-content:space-between;gap:12px;margin-top:28px}
+.summary{background:var(--teal-light);border-radius:var(--radius);padding:22px;margin-bottom:20px}
+.summary h4{font-size:15px;margin-bottom:12px}
+.sum-row{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px dashed var(--teal-mid);font-size:14.5px}
+.sum-row:last-child{border-bottom:none}
+.sum-row span:first-child{color:var(--muted);font-weight:600}
+.sum-row span:last-child{font-weight:700;color:var(--navy);text-align:right}
+.confirm-note{background:#fff8e1;border:1px solid #f0dfa0;border-radius:12px;padding:13px 16px;font-size:14px;color:#6b5312;margin-bottom:20px}
+.confirm-note b{color:#5d4600}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.svc-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 4px 16px rgba(16,40,46,.04)}
+.svc-card .icon{width:48px;height:48px;border-radius:14px;background:var(--teal-light);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.svc-card .icon svg{width:26px;height:26px;stroke:var(--teal)}
+.svc-card h3{font-size:19px;margin-bottom:6px}
+.svc-card p{font-size:14.5px;color:var(--muted);margin-bottom:12px}
+.svc-card ul{list-style:none;font-size:14px}
+.svc-card li{padding:4px 0 4px 22px;position:relative}
+.svc-card li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
+.svc-card .price{margin-top:14px;font-size:13.5px;font-weight:700;color:var(--teal-dark)}
+
+/* clinics */
+.clinic-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.clinic-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column}
+.clinic-card.flag{border-color:var(--teal);box-shadow:var(--shadow)}
+.clinic-card h3{font-size:19px;margin-bottom:2px}
+.clinic-card .area{font-size:13px;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}
+.clinic-card address{font-style:normal;font-size:14px;color:var(--muted);line-height:1.6;flex:1}
+.clinic-card .hours{font-size:13.5px;font-weight:600;margin:12px 0}
+.clinic-card .hours span{color:var(--muted);font-weight:500}
+.clinic-card .actions{display:flex;gap:8px;margin-top:14px}
+.clinic-card .actions .btn{flex:1;padding:10px 8px;font-size:13.5px}
+.badge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--teal);color:#fff;border-radius:999px;padding:4px 10px;margin-bottom:8px}
+.badge.new{background:#b7791f}
+
+/* about */
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-in{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about-in h2{font-size:clamp(26px,4vw,34px);margin-bottom:14px}
+.about-in p{color:var(--muted);margin-bottom:14px}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.why-item{display:flex;gap:12px}
+.why-item .ic{width:40px;height:40px;flex:none;border-radius:12px;background:var(--teal-light);display:flex;align-items:center;justify-content:center}
+.why-item .ic svg{width:22px;height:22px;stroke:var(--teal)}
+.why-item h4{font-size:15px;color:var(--navy);margin-bottom:2px}
+.why-item p{font-size:13.5px;margin:0}
+
+/* faq */
+.faq-list{max-width:760px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:16px;font-weight:700;color:var(--navy);padding:18px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq-q::after{content:"+";font-size:22px;color:var(--teal);font-weight:400}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{display:none;padding:0 20px 18px;font-size:14.5px;color:var(--muted)}
+.faq-item.open .faq-a{display:block}
+
+/* alt booking */
+.alt-book{background:var(--navy);color:#fff}
+.alt-book h2{color:#fff}
+.alt-book .section-head p{color:#a9c2bd}
+.alt-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.alt-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:26px;text-align:center}
+.alt-card h3{color:#fff;font-size:19px;margin-bottom:6px}
+.alt-card p{color:#a9c2bd;font-size:14px;margin-bottom:18px}
+.alt-card .btn-wa{width:100%}
+.alt-card .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.alt-card .btn-ghost:hover{background:rgba(255,255,255,.1)}
+
+/* footer */
+footer.site{background:#0b1e23;color:#9db8b2;padding:48px 0 28px;font-size:14px}
+.foot-in{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:36px;margin-bottom:32px}
+footer.site h4{color:#fff;font-size:15px;margin-bottom:12px}
+footer.site a{color:#cfe3de}
+footer.site a:hover{color:#fff}
+.foot-logo{font-size:19px;font-weight:800;color:#fff;margin-bottom:8px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
+.demo-note{background:rgba(255,255,255,.06);border:1px dashed rgba(255,255,255,.25);border-radius:12px;padding:14px 16px;font-size:13px;margin-top:24px}
+
+@media(max-width:860px){
+  .hero-in{grid-template-columns:1fr}
+  .about-in{grid-template-columns:1fr}
+  nav.main{display:none}
+  .booking{padding:24px 18px}
+  section{padding:48px 0}
+  .foot-in{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">Concept Demo — this is a preview of how online booking could look for Dr. Jamal's Dental Care. It is not the clinic's live website.</div>
+
+<header class="site">
+  <div class="wrap header-in">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.5c-1.5-2-4.5-2.5-6-.5C4.5 7 5 11 6.5 14c1 2 1.5 5 2.5 5 1.2 0 1-3 1.5-5 .3-1.2 1.2-1.2 1.5 0 .5 2 .3 5 1.5 5 1 0 1.5-3 2.5-5 1.5-3 2-7 .5-9-1.5-2-4.5-1.5-6 .5z"/></svg>
+      </span>
+      <span>Dr. Jamal's Dental Care<small>KARACHI · SINCE 2016</small></span>
+    </a>
+    <nav class="main">
+      <a href="#services">Treatments</a>
+      <a href="#clinics">Our Clinics</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQs</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-wa btn-sm" href="https://wa.me/923111123500?text=Assalam-o-Alaikum!%20I%20would%20like%20to%20book%20a%20dental%20appointment." target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn btn-teal btn-sm" href="#book">Book Now</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-in">
+    <div>
+      <span class="eyebrow" style="color:#ffe9a8">4 Clinics Across Karachi</span>
+      <h1>Book your dentist <em>in under a minute.</em></h1>
+      <p class="lead">Pick your nearest clinic, choose a treatment and a time that suits you — then confirm it on WhatsApp. The same team, the same care, now with an online slot.</p>
+      <div class="hero-cta">
+        <a class="btn btn-teal" href="#book">Book an Appointment</a>
+        <a class="btn btn-ghost" href="#clinics">Find a Clinic</a>
+      </div>
+      <p class="hero-note">Prefer the usual way? Call or WhatsApp us — booking on WhatsApp and phone stays exactly as it is.</p>
+    </div>
+    <div class="hero-card">
+      <div class="stars">★★★★★ <span style="color:var(--navy);font-weight:800">4.9</span></div>
+      <h3>Trusted by Karachi families since 2016</h3>
+      <p class="sub">1,005 Google reviews across our four clinics, averaging 4.9 stars. Led by Dr. Jamal H. Memon, cosmetic dentist &amp; implantologist.</p>
+      <div class="stat-row">
+        <div class="stat"><b>4</b><span>Clinics</span></div>
+        <div class="stat"><b>13</b><span>Dentists</span></div>
+        <div class="stat"><b>23</b><span>Treatments</span></div>
+        <div class="stat"><b>24/7</b><span>Emergency</span></div>
+      </div>
+      <div class="trust">
+        <span class="chip">Mon–Sat · <b>11 AM – 8 PM</b></span>
+        <span class="chip">Consultation · <b>Rs 2,000</b></span>
+        <span class="chip">Female dentists available</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <!-- ============ BOOKING ============ -->
+  <div class="booking" id="book">
+    <div class="steps" id="stepsBar">
+      <div class="step active" data-n="1" data-step="1">Clinic</div>
+      <div class="step" data-n="2" data-step="2">Treatment</div>
+      <div class="step" data-n="3" data-step="3">Date &amp; Time</div>
+      <div class="step" data-n="4" data-step="4">Your Details</div>
+    </div>
+
+    <!-- STEP 1 : CLINIC -->
+    <div class="step-panel show" id="panel-1">
+      <h3>Choose your clinic</h3>
+      <p class="panel-sub">All four clinics keep the same hours — Monday to Saturday, 11 AM to 8 PM — and the same Rs 2,000 consultation.</p>
+      <div class="opt-grid" id="clinicGrid"></div>
+      <div class="nav-row">
+        <span></span>
+        <button class="btn btn-teal" id="toStep2" disabled>Continue →</button>
+      </div>
+    </div>
+
+    <!-- STEP 2 : SERVICE -->
+    <div class="step-panel" id="panel-2">
+      <h3>What do you need?</h3>
+      <p class="panel-sub">Every treatment is planned by a dentist trained in that exact field. Not sure? Choose “General Consultation” — the dentist will advise you.</p>
+      <div id="serviceList"></div>
+      <div class="nav-row">
+        <button class="btn btn-ghost" data-back="1">← Back</button>
+        <button class="btn btn-teal" id="toStep3" disabled>Continue →</button>
+      </div>
+    </div>
+
+    <!-- STEP 3 : DATE & TIME -->
+    <div class="step-panel" id="panel-3">
+      <h3>Pick a date &amp; time</h3>
+      <p class="panel-sub" id="dateSub">Showing the next 14 days at your chosen clinic. Sundays are closed.</p>
+      <div class="date-strip" id="dateStrip"></div>
+      <div class="slot-grid" id="slotGrid"></div>
+      <div class="nav-row">
+        <button class="btn btn-ghost" data-back="2">← Back</button>
+        <button class="btn btn-teal" id="toStep4" disabled>Continue →</button>
+      </div>
+    </div>
+
+    <!-- STEP 4 : DETAILS -->
+    <div class="step-panel" id="panel-4">
+      <h3>Your details</h3>
+      <p class="panel-sub">We only use these to confirm your booking. Nothing is stored on this page — your details go straight to the clinic on WhatsApp.</p>
+      <div class="field" id="fName">
+        <label for="inName">Full name</label>
+        <input type="text" id="inName" placeholder="e.g. Ahmed Raza" autocomplete="name">
+        <div class="err-msg">Please enter your full name.</div>
+      </div>
+      <div class="field" id="fPhone">
+        <label for="inPhone">Mobile number (WhatsApp)</label>
+        <input type="tel" id="inPhone" placeholder="03XX XXXXXXX" autocomplete="tel">
+        <div class="hint">The clinic will confirm your slot on this number.</div>
+        <div class="err-msg">Please enter a valid Pakistani mobile number (e.g. 03XX XXXXXXX).</div>
+      </div>
+      <div class="field">
+        <label for="inNote">Anything we should know? <span style="color:var(--muted);font-weight:500">(optional)</span></label>
+        <textarea id="inNote" rows="2" placeholder="e.g. Toothache since yesterday, or I prefer a morning slot"></textarea>
+      </div>
+      <label class="check-row"><input type="checkbox" id="inFemale"> I would prefer a female dentist, if available on the day.</label>
+      <div class="nav-row">
+        <button class="btn btn-ghost" data-back="3">← Back</button>
+        <button class="btn btn-teal" id="toConfirm">Review Booking →</button>
+      </div>
+    </div>
+
+    <!-- CONFIRMATION -->
+    <div class="step-panel" id="panel-confirm">
+      <h3>Review your booking</h3>
+      <p class="panel-sub">Check the details below. Tapping “Confirm on WhatsApp” opens WhatsApp with this booking already written — just press send.</p>
+      <div class="summary" id="summaryBox"></div>
+      <div class="confirm-note"><b>Please note:</b> your slot is requested until the clinic confirms it back to you on WhatsApp — usually within clinic hours (Mon–Sat, 11 AM–8 PM).</div>
+      <div class="nav-row" style="flex-wrap:wrap">
+        <button class="btn btn-ghost" data-back="4">← Edit Details</button>
+        <a class="btn btn-wa" id="waConfirm" href="#" target="_blank" rel="noopener">Confirm on WhatsApp →</a>
+      </div>
+      <p style="margin-top:14px;font-size:13.5px;color:var(--muted);text-align:center">Rather call? <a id="callLink" href="tel:+923111123500"><b>Call the clinic</b></a> — or start over below.</p>
+      <p style="text-align:center;margin-top:6px"><button class="btn btn-ghost btn-sm" id="restartBtn" type="button">Book another appointment</button></p>
+    </div>
+  </div>
+
+  <!-- ============ SERVICES ============ -->
+  <section id="services">
+    <div class="section-head">
+      <span class="eyebrow">Our Treatments</span>
+      <h2>Every treatment, handled by its specialist</h2>
+      <p>23 treatments across five areas of dentistry — planned by the dentist trained for it, with a written estimate before anything starts.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.5c-1.5-2-4.5-2.5-6-.5C4.5 7 5 11 6.5 14c1 2 1.5 5 2.5 5 1.2 0 1-3 1.5-5 .3-1.2 1.2-1.2 1.5 0 .5 2 .3 5 1.5 5 1 0 1.5-3 2.5-5 1.5-3 2-7 .5-9-1.5-2-4.5-1.5-6 .5z"/></svg></div>
+        <h3>Implants, Root Canals &amp; Restorative</h3>
+        <p>We save damaged teeth wherever we can. When a tooth can't be saved, we replace it with a fixed tooth that looks and chews like your own.</p>
+        <ul><li>Dental implants &amp; All-on-4</li><li>Root canal treatment</li><li>Crowns, bridges &amp; dentures</li><li>Tooth-coloured fillings</li></ul>
+        <p class="price">Single implant from Rs 135,000 — post, abutment &amp; crown included</p>
+      </div>
+      <div class="svc-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-9.5-9C.8 8 3 4.5 6.5 4.5c2 0 3.5 1 4.5 2.5.5.8 1.5.8 2 0 1-1.5 2.5-2.5 4.5-2.5C21 4.5 23.2 8 21.5 12 19 16.5 12 21 12 21z"/></svg></div>
+        <h3>Cosmetic Dentistry &amp; Smile Makeovers</h3>
+        <p>Brighter, better-shaped teeth, planned around your face and smile line — with a digital preview before treatment begins.</p>
+        <ul><li>Smile makeover plans</li><li>Porcelain &amp; composite veneers</li><li>Teeth whitening</li><li>Digital Smile Design</li></ul>
+        <p class="price">Planned by Dr. Jamal H. Memon</p>
+      </div>
+      <div class="svc-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c4-1 6-3 8-6s4-5 8-6M4 20c1-4 3-6 6-8s5-4 6-8"/></svg></div>
+        <h3>Braces &amp; Clear Aligners</h3>
+        <p>Straighter teeth and a healthier bite for children, teens and adults — planned by two consultant orthodontists.</p>
+        <ul><li>Metal &amp; ceramic braces</li><li>Clear aligners</li><li>Braces consultation &amp; planning</li></ul>
+        <p class="price">For kids, teens &amp; adults</p>
+      </div>
+      <div class="svc-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5"/></svg></div>
+        <h3>Checkups, Cleaning, Gum Care &amp; Kids</h3>
+        <p>Regular care that catches problems early — while they are quicker and cheaper to fix — for every age in the family.</p>
+        <ul><li>General checkup &amp; consultation</li><li>Scaling &amp; polishing</li><li>Gum treatment</li><li>Children's dentistry</li></ul>
+        <p class="price">First consultation Rs 2,000</p>
+      </div>
+      <div class="svc-card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg></div>
+        <h3>Extractions, Oral Surgery &amp; 24/7 Emergencies</h3>
+        <p>Consultant oral and maxillofacial surgeons handle impacted teeth, jaw problems and complex surgery — and our emergency line is open day and night.</p>
+        <ul><li>Wisdom tooth extraction</li><li>Extractions &amp; oral surgery</li><li>Severe toothache, swelling &amp; broken teeth</li></ul>
+        <p class="price">24/7 emergency help on WhatsApp</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLINICS ============ -->
+  <section id="clinics" style="padding-top:16px">
+    <div class="section-head">
+      <span class="eyebrow">Our Clinics</span>
+      <h2>Four clinics across Karachi</h2>
+      <p>Same hours, same Rs 2,000 consultation, same team standard — choose the one nearest to you.</p>
+    </div>
+    <div class="clinic-grid" id="clinicCards"></div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="wrap about-in">
+      <div>
+        <span class="eyebrow">Since 2016</span>
+        <h2>Specialist-led care, led by Dr. Jamal H. Memon</h2>
+        <p>Dr. Jamal's Dental Care began in 2016 at Anklesaria Hospital in Saddar, with a simple aim: dentistry built on international treatment protocols, at prices Karachi families can afford — with every cost explained before treatment starts.</p>
+        <p>Today it is a 4-clinic network across Karachi. Every dentist is registered with the Pakistan Medical &amp; Dental Council, and the team includes consultants, assistant professors and FCPS-trained specialists.</p>
+        <p><b style="color:var(--navy)">Dr. Jamal H. Memon</b> — B.D.S., C. Implant Dentistry, C. Ortho, M.Sc.D.S. Trained (Prosthodontics). Certified implantologist and cosmetic dentist with 15 years' experience, practising at the flagship Saddar clinic.</p>
+      </div>
+      <div class="why">
+        <div class="why-item"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M12 3l7 3v5c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6z"/></svg></span><div><h4>A named specialist</h4><p>2 oral surgeons, 2 consultant orthodontists, 3 endodontic consultants, 1 periodontist.</p></div></div>
+        <div class="why-item"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></span><div><h4>Price in writing first</h4><p>An itemised written estimate at your Rs 2,000 consultation — before anything starts.</p></div></div>
+        <div class="why-item"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5"/></svg></span><div><h4>Female dentists available</h4><p>Ask for a female dentist when you book — including a periodontist and an FCPS endodontist.</p></div></div>
+        <div class="why-item"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><h4>24/7 emergency line</h4><p>Toothache or a broken tooth at night? The emergency line on WhatsApp is answered around the clock.</p></div></div>
+        <div class="why-item"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M12 3l7 3v5c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><div><h4>Sterile, every visit</h4><p>Class B autoclave cycles, digital X-rays and intraoral cameras at every clinic.</p></div></div>
+        <div class="why-item"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></span><div><h4>Overseas patients welcome</h4><p>Patients from Saudi Arabia, the UK, the USA and Canada — treatment planned around short trips.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq">
+    <div class="section-head">
+      <span class="eyebrow">Good to Know</span>
+      <h2>Questions patients ask us</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q" type="button">How much is the first consultation?</button><div class="faq-a">Your first visit is a Rs 2,000 consultation with a dentist, who examines your teeth and gives you a written estimate before any treatment starts.</div></div>
+      <div class="faq-item"><button class="faq-q" type="button">Can I see a female dentist?</button><div class="faq-a">Yes. Five of our dentists are women, including an oral surgeon and implantologist, a root canal consultant and a periodontist. Just ask for a female dentist when you book.</div></div>
+      <div class="faq-item"><button class="faq-q" type="button">What if I have a dental emergency at night?</button><div class="faq-a">We provide 24/7 emergency dental care for severe toothache, swelling, bleeding and broken or knocked-out teeth. Message us on WhatsApp at 0311 1123500 and we will tell you where to come.</div></div>
+      <div class="faq-item"><button class="faq-q" type="button">Which clinic should I visit?</button><div class="faq-a">All four clinics offer the same core services and the same hours, Monday to Saturday, 11 AM to 8 PM. Most patients choose the nearest one: Saddar (Anklesaria Hospital) for central Karachi, Clifton (The Plaza, Do Talwar) for Clifton and DHA, North Nazimabad (Shah Faisal Plaza, Block B) for the north of the city, and Gulistan-e-Johar (Abdullah Heights, Block 16) for Gulshan-e-Iqbal and Malir.</div></div>
+      <div class="faq-item"><button class="faq-q" type="button">How do I book an appointment?</button><div class="faq-a">Use the booking form above to pick a clinic, treatment, date and time — then confirm it on WhatsApp. Or message us on WhatsApp at 0311 1123500, or call your nearest branch directly.</div></div>
+    </div>
+  </section>
+
+  <!-- ============ ALT BOOKING ============ -->
+  <section class="alt-book">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" style="color:#ffe9a8">Prefer the usual way?</span>
+        <h2>Book on WhatsApp or by phone — as always</h2>
+        <p>Online booking is simply an extra option. WhatsApp and phone booking stay exactly as they are.</p>
+      </div>
+      <div class="alt-grid">
+        <div class="alt-card">
+          <h3>WhatsApp us</h3>
+          <p>The fastest way to reach us — message 0311 1123500 and tell us what you need.</p>
+          <a class="btn btn-wa" href="https://wa.me/923111123500?text=Assalam-o-Alaikum!%20I%20would%20like%20to%20book%20a%20dental%20appointment." target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+        <div class="alt-card">
+          <h3>Call your nearest clinic</h3>
+          <p>Saddar 0311 1123500 · Clifton 0311 1177884 · North Nazimabad 0316 1177885 · Gulistan-e-Johar 0316 9977885</p>
+          <a class="btn btn-ghost" href="tel:+923111123500">Call 0311 1123500</a>
+        </div>
+        <div class="alt-card">
+          <h3>Book online</h3>
+          <p>Pick a clinic, treatment and time slot above — then confirm it on WhatsApp in one tap.</p>
+          <a class="btn btn-teal" href="#book" style="width:100%">Book Online</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <div class="foot-logo">Dr. Jamal's Dental Care</div>
+        <p>Specialist dental care in Karachi since 2016. Four clinics — Saddar, Clifton, North Nazimabad and Gulistan-e-Johar — with 24/7 emergency help on WhatsApp.</p>
+        <p style="margin-top:12px">★★★★★ 4.9 · 1,005 Google reviews</p>
+      </div>
+      <div>
+        <h4>Our Clinics</h4>
+        <p>Saddar (Flagship) — Anklesaria Hospital, Garden Road<br>
+        Clifton — The Plaza, Do Talwar<br>
+        North Nazimabad — Shah Faisal Plaza, Block B<br>
+        Gulistan-e-Johar — Abdullah Heights, Block 16</p>
+      </div>
+      <div>
+        <h4>Contact &amp; Hours</h4>
+        <p>WhatsApp: <a href="https://wa.me/923111123500" target="_blank" rel="noopener">0311 1123500</a><br>
+        Mon – Sat: 11 AM – 8 PM<br>
+        Sunday: Closed<br>
+        Emergency: 24/7 on WhatsApp<br>
+        Main website: <a href="https://drjamalsdentalcare.com" target="_blank" rel="noopener">drjamalsdentalcare.com</a></p>
+      </div>
+    </div>
+    <div class="demo-note"><b style="color:#fff">Concept Demo.</b> This page is a design preview built to show how online booking could work for Dr. Jamal's Dental Care. It is not the clinic's official website and bookings made here are sent to the clinic on WhatsApp for confirmation. All clinic details shown are from the clinic's own website, drjamalsdentalcare.com.</div>
+    <div class="foot-bottom">
+      <span>© 2026 Dr. Jamal's Dental Care — Concept Demo</span>
+      <span>Book online · WhatsApp · Phone</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+const CLINICS = [
+  {id:'saddar', name:'Saddar', tag:'Flagship', rating:'4.9', reviews:'585', address:'Anklesaria Hospital, 1st Floor, Room No. 47, Makki Masjid, Aga Khan III Road (Garden Road), near Gul Plaza, Preedy Quarters, Karachi', phone:'0311 1123500', phoneIntl:'+923111123500'},
+  {id:'clifton', name:'Clifton', tag:'The Plaza, Do Talwar', rating:'4.9', reviews:'226', address:'Suite #103, 1st Floor, Medilink Clinics, The Plaza Shopping Mall, Do Talwar, Block 9, Clifton, Karachi 75600', phone:'0311 1177884', phoneIntl:'+923111177884'},
+  {id:'nazimabad', name:'North Nazimabad', tag:'Shah Faisal Plaza, Block B', rating:'5.0', reviews:'172', address:'Shop No. A-8, Shah Faisal Plaza, opposite Dilpasand, near Hanif Hospital, Block B, North Nazimabad Town, Karachi 74700', phone:'0316 1177885', phoneIntl:'+923161177885'},
+  {id:'johar', name:'Gulistan-e-Johar', tag:'New Clinic', rating:'New', reviews:'', address:'Shop No. A-6/1, Ground Floor, Abdullah Heights, Block 16, opposite Continental Bakers, K.D.A. Scheme No. 36, Gulistan-e-Johar, Karachi 75290', phone:'0316 9977885', phoneIntl:'+923169977885'}
+];
+const SERVICES = [
+  {cat:'Start Here', items:[
+    {name:'General Consultation', desc:'Examination by a dentist, with a written treatment plan and estimate.', price:'Rs 2,000'},
+    {name:'Emergency Visit', desc:'Severe toothache, swelling, bleeding or a broken tooth — 24/7 help.', price:'24/7 on WhatsApp'}
+  ]},
+  {cat:'Restorative', items:[
+    {name:'Dental Implants', desc:'Single-tooth, All-on-4 and All-on-6 solutions for missing teeth.', price:'From Rs 135,000'},
+    {name:'Root Canal Treatment', desc:'Pain-managed root canal therapy by consultant endodontists.', price:''},
+    {name:'Crowns, Bridges & Dentures', desc:'Zirconia crowns, fixed bridges and complete or partial dentures.', price:''},
+    {name:'Tooth-Coloured Filling', desc:'Natural-looking fillings for decayed or damaged teeth.', price:''}
+  ]},
+  {cat:'Cosmetic', items:[
+    {name:'Smile Makeover', desc:'A complete plan combining whitening, veneers, bonding or crowns.', price:''},
+    {name:'Veneers', desc:'Porcelain & composite veneers for colour, shape, chips and small gaps.', price:''},
+    {name:'Teeth Whitening', desc:'In-clinic and take-home whitening that safely lifts stains.', price:''},
+    {name:'Digital Smile Design', desc:'Preview your new smile digitally before treatment begins.', price:''}
+  ]},
+  {cat:'Orthodontics', items:[
+    {name:'Braces', desc:'Metal and ceramic braces for children, teens and adults.', price:''},
+    {name:'Clear Aligners', desc:'Nearly invisible aligners to straighten teeth and fix bite problems.', price:''},
+    {name:'Braces Consultation', desc:'Diagnosis and an accurate treatment plan for crowded teeth.', price:''}
+  ]},
+  {cat:'Family & Preventive', items:[
+    {name:'Checkup & Cleaning', desc:'Routine checkup with scaling & polishing.', price:''},
+    {name:'Gum Treatment', desc:'Treatment for bleeding gums and gum disease.', price:''},
+    {name:"Kids' Dentistry", desc:'Gentle, child-friendly checkups, cleanings and fillings.', price:''},
+    {name:'Wisdom Tooth Extraction', desc:'Removal of impacted or painful wisdom teeth.', price:''}
+  ]}
+];
+const SLOTS = ['11:00 AM','12:00 PM','1:00 PM','2:00 PM','3:00 PM','4:00 PM','5:00 PM','6:00 PM','7:00 PM'];
+const state = {clinic:null, service:null, date:null, time:null};
+
+const $ = s => document.querySelector(s);
+const $$ = s => Array.from(document.querySelectorAll(s));
+
+/* ---- step 1: clinics ---- */
+$('#clinicGrid').innerHTML = CLINICS.map(c => `
+  <button type="button" class="opt" data-clinic="${c.id}">
+    ${c.id==='saddar' ? '<span class="tag">★ Flagship</span>' : c.id==='johar' ? '<span class="tag">New Clinic</span>' : ''}
+    <h4>${c.name}</h4>
+    <p>${c.address}</p>
+    <div class="meta">${c.rating==='New' ? 'New branch' : '★ ' + c.rating + ' · ' + c.reviews + ' reviews'} <span>· ${c.phone}</span></div>
+  </button>`).join('');
+$$('#clinicGrid .opt').forEach(b => b.addEventListener('click', () => {
+  $$('#clinicGrid .opt').forEach(x => x.classList.remove('sel'));
+  b.classList.add('sel');
+  state.clinic = CLINICS.find(c => c.id === b.dataset.clinic);
+  $('#toStep2').disabled = false;
+}));
+
+/* ---- clinic cards in footer section ---- */
+$('#clinicCards').innerHTML = CLINICS.map(c => `
+  <div class="clinic-card ${c.id==='saddar' ? 'flag' : ''}">
+    ${c.id==='saddar' ? '<span class="badge">★ Flagship</span>' : c.id==='johar' ? '<span class="badge new">New</span>' : ''}
+    <h3>${c.name}</h3>
+    <div class="area">${c.tag}</div>
+    <address>${c.address}</address>
+    <p class="hours">${c.rating==='New' ? 'New branch' : '★ ' + c.rating + ' · ' + c.reviews + ' Google reviews'}<br><span>Mon – Sat · 11 AM – 8 PM · Sunday closed</span></p>
+    <div class="actions">
+      <a class="btn btn-ghost" href="tel:${c.phoneIntl}">Call ${c.phone}</a>
+      <a class="btn btn-wa" href="https://wa.me/923111123500?text=${encodeURIComponent('Assalam-o-Alaikum! I would like to book at the ' + c.name + ' clinic.')}" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>`).join('');
+
+/* ---- step 2: services ---- */
+$('#serviceList').innerHTML = SERVICES.map(g => `
+  <div class="svc-cat">${g.cat}</div>
+  <div class="opt-grid">${g.items.map(s => `
+    <button type="button" class="opt" data-service="${s.name}">
+      <h4>${s.name}</h4>
+      <p>${s.desc}</p>
+      ${s.price ? `<div class="meta">${s.price}</div>` : ''}
+    </button>`).join('')}
+  </div>`).join('');
+$$('#serviceList .opt').forEach(b => b.addEventListener('click', () => {
+  $$('#serviceList .opt').forEach(x => x.classList.remove('sel'));
+  b.classList.add('sel');
+  state.service = b.dataset.service;
+  $('#toStep3').disabled = false;
+}));
+
+/* ---- step 3: dates & slots ---- */
+const days = [];
+{
+  const d = new Date();
+  while (days.length < 14) {
+    d.setDate(d.getDate() + 1);
+    if (d.getDay() !== 0) days.push(new Date(d)); // skip Sundays — clinic closed
+  }
+}
+const fmtLong = dt => dt.toLocaleDateString('en-GB', {weekday:'long', day:'numeric', month:'long', year:'numeric'});
+$('#dateStrip').innerHTML = days.map((d,i) => `
+  <button type="button" class="date-chip ${i===0?'sel':''}" data-i="${i}">
+    <span class="dow">${d.toLocaleDateString('en-GB',{weekday:'short'})}</span>
+    <span class="dnum">${d.getDate()}</span>
+    <span class="dmon">${d.toLocaleDateString('en-GB',{month:'short'})}</span>
+  </button>`).join('');
+state.date = days[0];
+function renderSlots(){
+  const isToday = state.date.toDateString() === new Date().toDateString();
+  const nowH = new Date().getHours() + 1;
+  $('#slotGrid').innerHTML = SLOTS.map(t => {
+    const h = parseInt(t, 10) + (t.includes('PM') && !t.startsWith('12') ? 12 : 0);
+    const dis = isToday && h <= nowH;
+    return `<button type="button" class="slot" data-t="${t}" ${dis?'disabled':''}>${t}</button>`;
+  }).join('');
+  $$('#slotGrid .slot').forEach(b => b.addEventListener('click', () => {
+    $$('#slotGrid .slot').forEach(x => x.classList.remove('sel'));
+    b.classList.add('sel');
+    state.time = b.dataset.t;
+    $('#toStep4').disabled = false;
+  }));
+}
+renderSlots();
+$$('#dateStrip .date-chip').forEach(b => b.addEventListener('click', () => {
+  $$('#dateStrip .date-chip').forEach(x => x.classList.remove('sel'));
+  b.classList.add('sel');
+  state.date = days[parseInt(b.dataset.i, 10)];
+  state.time = null;
+  $('#toStep4').disabled = true;
+  renderSlots();
+}));
+
+/* ---- navigation ---- */
+function goStep(n){
+  $$('.step-panel').forEach(p => p.classList.remove('show'));
+  const map = {1:'panel-1',2:'panel-2',3:'panel-3',4:'panel-4',5:'panel-confirm'};
+  $('#' + map[n]).classList.add('show');
+  $$('#stepsBar .step').forEach(s => {
+    const sn = parseInt(s.dataset.step, 10);
+    s.classList.toggle('active', sn === n);
+    s.classList.toggle('done', sn < n);
+  });
+  $('#book').scrollIntoView({behavior:'smooth', block:'start'});
+}
+$('#toStep2').addEventListener('click', () => goStep(2));
+$('#toStep3').addEventListener('click', () => goStep(3));
+$('#toStep4').addEventListener('click', () => goStep(4));
+$$('[data-back]').forEach(b => b.addEventListener('click', () => goStep(parseInt(b.dataset.back, 10))));
+
+/* ---- step 4: validation & confirm ---- */
+function validPhone(v){
+  const d = v.replace(/\D/g, '');
+  return (d.length === 11 && d.startsWith('03')) || (d.length === 12 && d.startsWith('92')) || (d.length === 10 && d.startsWith('3'));
+}
+$('#toConfirm').addEventListener('click', () => {
+  const name = $('#inName').value.trim();
+  const phone = $('#inPhone').value.trim();
+  let ok = true;
+  if (name.length < 3) { $('#fName').classList.add('err'); ok = false; } else $('#fName').classList.remove('err');
+  if (!validPhone(phone)) { $('#fPhone').classList.add('err'); ok = false; } else $('#fPhone').classList.remove('err');
+  if (!ok) return;
+  const c = state.clinic, note = $('#inNote').value.trim(), female = $('#inFemale').checked;
+  $('#summaryBox').innerHTML = `
+    <h4>Your appointment request</h4>
+    <div class="sum-row"><span>Clinic</span><span>${c.name} — ${c.tag}</span></div>
+    <div class="sum-row"><span>Address</span><span>${c.address}</span></div>
+    <div class="sum-row"><span>Treatment</span><span>${state.service}</span></div>
+    <div class="sum-row"><span>Date</span><span>${fmtLong(state.date)}</span></div>
+    <div class="sum-row"><span>Time</span><span>${state.time}</span></div>
+    <div class="sum-row"><span>Name</span><span>${name.replace(/</g,'&lt;')}</span></div>
+    <div class="sum-row"><span>Phone</span><span>${phone.replace(/</g,'&lt;')}</span></div>
+    ${female ? '<div class="sum-row"><span>Preference</span><span>Female dentist, if available</span></div>' : ''}
+    ${note ? `<div class="sum-row"><span>Note</span><span>${note.replace(/</g,'&lt;')}</span></div>` : ''}`;
+  const msg = `Assalam-o-Alaikum! I would like to book an appointment at Dr. Jamal's Dental Care.\n\nClinic: ${c.name} (${c.tag})\nTreatment: ${state.service}\nDate: ${fmtLong(state.date)}\nTime: ${state.time}\nName: ${name}\nPhone: ${phone}${female ? '\nPreference: Female dentist, if available' : ''}${note ? '\nNote: ' + note : ''}\n\nPlease confirm my slot. Thank you!`;
+  $('#waConfirm').href = 'https://wa.me/923111123500?text=' + encodeURIComponent(msg);
+  $('#callLink').href = 'tel:' + c.phoneIntl;
+  $('#callLink').innerHTML = '<b>Call ' + c.name + ' — ' + c.phone + '</b>';
+  goStep(5);
+});
+$('#restartBtn').addEventListener('click', () => {
+  state.clinic = null; state.service = null; state.time = null;
+  state.date = days[0];
+  $$('#clinicGrid .opt, #serviceList .opt').forEach(x => x.classList.remove('sel'));
+  $$('#dateStrip .date-chip').forEach((x,i) => x.classList.toggle('sel', i===0));
+  $('#inName').value = ''; $('#inPhone').value = ''; $('#inNote').value = ''; $('#inFemale').checked = false;
+  $('#toStep2').disabled = true; $('#toStep3').disabled = true; $('#toStep4').disabled = true;
+  renderSlots();
+  goStep(1);
+});
+
+/* ---- FAQ accordion ---- */
+$$('.faq-item').forEach(it => it.querySelector('.faq-q').addEventListener('click', () => {
+  const open = it.classList.contains('open');
+  $$('.faq-item').forEach(x => x.classList.remove('open'));
+  if (!open) it.classList.add('open');
+}));
+</script>
+</body>
+</html>
